@@ -1,8 +1,1 @@
-<script type="module">
-async function loaded(reader) {
-    import { Client } from "https://cdn.jsdelivr.net/npm/@gradio/client/dist/index.min.js";
-    const client = await Client.connect("gperea/catdog");
-    const result = await client.predict("/classify_image", {img: handle_file(reader.result),});
-    results.innerHTML = `<br/><img src="${result.data}" width="300"> <p>${label}</p>`
-  }
-</script>
+
