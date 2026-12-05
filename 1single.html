@@ -9,12 +9,6 @@ layout: default
 <div id="results"></div>
 <script>
 async function loaded(reader) {
-  //  const response = await fetch("https://gperea-catdog.hf.space/gradio_api/call/v2/classify_image", {
-  //    method: "POST", body: JSON.stringify({ "data": [reader.result] }),
-  //   headers: { "Content-Type": "application/json" }
-  //  });
-  //  const json = await response.json();
-  //  const label = json['data'][0]['confidences'][0]['label'];
     const client = await Client.connect("gperea/catdog");
     const result = await client.predict("/classify_image", {img: handle_file(reader.result),});
     results.innerHTML = `<br/><img src="${result.data}" width="300"> <p>${label}</p>`
