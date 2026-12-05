@@ -1,3 +1,5 @@
- <script>
-        import { Client } from "https://cdn.jsdelivr.net/npm/@gradio/client/dist/index.min.js";
+ <script  type="module">
+        import { Client, handle_file} from "https://cdn.jsdelivr.net/npm/@gradio/client/dist/index.min.js";
+        window.Client = Client;
+        window.handle_file = handle_file;
  </script>
