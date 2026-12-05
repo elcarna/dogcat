@@ -1,8 +1,12 @@
+html
 ---
 title: 1. Single file
 layout: default
 ---
-
+{% include head.html %}
+<html lang="en">
+  {% include head.html %}
+  <body>
 <input id="photo" type="file">
 <div id="results"></div>
 <script>
@@ -22,3 +26,5 @@ layout: default
   }
   photo.addEventListener('input', read);
 </script>
+  </body>
+</html>
