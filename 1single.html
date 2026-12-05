@@ -2,9 +2,6 @@
 title: 1. Single file
 layout: default
 ---
-<html lang="en">
-  {% include head.html %}
-  <body>
 <input id="photo" type="file">
 <div id="results"></div>
 <script>
@@ -20,5 +17,3 @@ async function loaded(reader) {
   }
   photo.addEventListener('input', read);
 </script>
-  </body>
-</html>
